@@ -1,0 +1,7 @@
+{
+  "name": "AI People Counter",
+  "description": "A web application that uses your camera and AI to detect and count people in real-time.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
